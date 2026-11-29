@@ -1,0 +1,119 @@
+1. You provide a good overview of Evergreen Market and its inventory management challenges. However, additional detail is needed regarding how the organization currently leverages data analytics and analytical tools to make decisions.
+
+You state that Evergreen's analytics are descriptive rather than fully integrated into replenishment. How is the organization currently performing descriptive analytics? What tools and methodologies are leveraged? How are the findings communicated to decision-makers?
+
+Remember that you are assuming the role of a data analytics professional hired by Evergreen Market.
+
+
+2. The evaluation of your organization's current data sources should be communicated in detailed, well-supported paragraphs rather than a table identifying benefits and limitations.
+
+You identify point-of-sale data, inventory records, demand forecasts, and supplier logs. Go into greater detail regarding how each of these data sources currently supports organizational decisions and whether it is appropriate for its current usage.
+
+Missing required screenshots
+
+
+3. This section should have been developed using well-supported sentences rather than primarily presenting your analysis in a table.
+
+You identify several potentially beneficial data points, including inventory events, supplier performance, costs, waste, transactions, customer outcomes, and external factors.
+
+Identify a handful of meaningful data points and provide detailed explanations of how each could add business value.
+
+
+4. Nice job distinguishing the potential value of adopting a data analytics strategy from continuing the organization's current practices.
+
+Expand on how adopting a data analytics strategy could benefit Evergreen as a whole, including procurement, merchandising, customer satisfaction, sustainability, and financial planning.
+
+
+5. How were these targets established? You acknowledge that they were not derived from your analysis. What specific findings could help establish realistic targets?
+
+Explain how each goal aligns with the organization's mission and how achieving each goal would add business value.
+
+What is WAPE? Why is it an appropriate measure of forecasting performance for Evergreen Market? How would an improvement in this measure translate into improved replenishment decisions?
+
+
+6. The details of each stage of the data analytics life cycle should walk management through activities specific to your organization in well-supported paragraphs rather than a numbered list.
+
+Although you identify all eight stages, additional detail is needed regarding how the activities would be performed.
+
+For example, you state:
+
+“Analysts standardize dates and units, distinguish sales from returns, join validated keys, reconcile totals, flag missing records, and identify stockout-censored demand.”
+
+How? What specific data preparation and validation activities would be performed using Evergreen's data?
+
+
+7. This section requires an analysis of how applying the data analytics life cycle helps infer predictability, performance, quality, and security.
+
+Provide detailed explanations connecting the activities performed during the life cycle to each of these four concepts.
+
+
+8. You identify several benefits and limitations of the available dataset. However, much of your assessment is presented in a table rather than through substantive written analysis.
+
+You identify a correlation of approximately 0.997 between demand forecasts and units sold. What could this indicate regarding the applicability and reliability of the existing forecast data?
+
+You also identify several security controls. Explain how these controls specifically address the risks associated with collecting and integrating Evergreen's supplier, financial, inventory, and customer-related data.
+
+
+9. This section should have been addressed in detailed, well-supported paragraphs rather than a table.
+
+You identify Python, pandas, Jupyter Notebook, Matplotlib, Seaborn, missingno, and spreadsheets as current tools. However, have you established that these are tools currently leveraged by Evergreen Market, or are these the tools you used to conduct your analysis?
+
+CSV is a file format, not a data analytics tool.
+
+Provide a more detailed assessment of how the organization's existing tools could meet the needs of your initiative and what limitations would justify adopting additional technologies.
+
+
+10. Again, presenting your assessment in a table is not an acceptable substitute for detailed, well-supported paragraphs.
+
+This section should assess the applicability of the organization's existing analytical tools to the specific characteristics and forms of your data.
+
+Provide additional detail regarding how each existing tool handles continuous, discrete, categorical, temporal, structured, semi-structured, and unstructured data.
+
+How would the existing tools handle numerical inventory levels, categorical product identifiers, ordinal customer satisfaction ratings, and unstructured customer feedback? What limitations exist?
+
+
+11. You identify PostgreSQL and Microsoft Power BI as two potentially beneficial tools. However, this section requires a detailed assessment of their applicability and value as they relate to your data, goals, and initiative.
+
+A table listing capabilities and limitations is not sufficient.
+
+Explain why these two tools are appropriate for Evergreen's specific needs rather than simply describing their general capabilities.
+
+
+12. You identify several potential benefits of your initiative, including reduced inventory investment, improved product availability, reduced waste, and reduced markdown exposure.
+
+However, what is the estimated value of your proposed initiative?
+
+Tie the anticipated value more explicitly to the organization's overall mission. What is the value of adopting this data analytics initiative beyond improving forecast accuracy?
+
+
+13. You identify several interesting findings from your analysis, including a correlation of approximately 0.997 between demand forecasts and units sold and minimal differences in sales across discount and promotion groups.
+
+However, what do these findings mean to management?
+
+What insights did you gain from evaluating the various analytical tools and technologies?
+
+How are these insights potentially beneficial to Evergreen Market, the retail industry, the organization's future, and your future as an analytics professional?
+
+14. Your visualizations include inventory distributions, monthly sales and demand forecasts, inventory risk classifications, sell-through distributions by discount band, and forecast demand compared with actual sales.
+
+However, you identify specific store-product combinations that may warrant further investigation in your conclusion. Where is the visualization depicting these findings?
+
+The visualization on page 21 displays shortage risk as 0.0%, while your written analysis identifies 0.04%. Ensure that your visualizations communicate the findings accurately without rounding meaningful observations to zero.
+
+Your visualizations should communicate actionable insights that management can leverage rather than primarily identifying areas requiring additional investigation.
+
+
+15. Remember that a proposal is meant to be accepted. There are specific communication techniques and considerations that can help encourage management to approve your initiative.
+
+The excessive use of tables throughout the submission detracts from your ability to communicate detailed, well-supported analysis to management.
+
+Remember your role as a data analytics professional hired by Evergreen Market. References to the course, milestones, and supplied data are not appropriate for a professional business proposal.
+
+
+16. the excessive use of tables and abbreviated explanations detracts from the overall flow of your proposal.
+
+Several technical terms, including WAPE, MAE, forecast bias, target leakage, schema enforcement, and seasonal-naive forecasting, require additional explanation for a nontechnical audience.
+
+Review your APA formatting and ensure that the sources included in your reference list are appropriately incorporated into the body of your proposal to support your statements and recommendations.
+
+
