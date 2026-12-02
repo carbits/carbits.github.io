@@ -1,0 +1,12 @@
+Throughout this course, you’ve been introduced to a range of analytic models, visualization strategies, and tools for transforming data into meaningful insights. For this discussion, reflect on your real-world experience—past or present—where performance measurement was essential to success in a business, team, or organizational setting. 
+
+In your initial post, please address the following: 
+
+Describe the scenario: What was the business or organizational context? What were the goals? 
+What metrics were used to evaluate performance? In hindsight, what additional or alternative metrics would have provided a more complete picture? 
+Which analytic model(s) from this course (regression, clustering, dashboards, forecasting, A/B testing, and the like) would you apply to better assess and understand performance? Why? 
+Then, respond to two peers by comparing and contrasting your experiences: 
+
+Did they choose a different model or approach? What can you learn from their strategy? 
+How might their metrics or analytic tools have improved your own scenario, or vice versa? 
+Use this opportunity to demonstrate your ability to think critically about data-informed decision making and connect theory to practice.

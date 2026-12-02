@@ -1,0 +1,25 @@
+In one of my Jobs, in the past, we had to do cost optimization in the Cloud Expenses.
+The company was huge and there was a huge spending in the AWS Public Cloud. We had close to 2000 AWS accounts for the organization that belongs to various LOBs(Lines of Businesses).
+The AWS expenditure was on several millions every month - for the usage of various AWS services. The most often used services were EC2, S3, EBS, EFS, RDS(Postgres), VPCs etc.
+
+The goal was to save money by identifying unused or less used services/resources and upscaling or downscaling either horizontally or vertically.
+
+This was done in three steps. Gather the usage information from the logs, metrics in terms of size(number), uptime, service used time, type of service contract(price varies based on this), EC2 instance Type, Storage Volume Type, Autoscaling Group Type/name, etc. Few of the periodic logs that were collected and used were CloudWatch logs, Compute Optimizer logs, Trusted Advisor information etc.
+
+After collecting for the past one week, we had to merge with our LOB/custom data(to map AWS account with LOB Information, Point of Contact, CTO of the individual LOB, Cost Center etc). In this process, we had to normalize few data to make it scaled to a uniform range, and do few conversions from one data type to another(all the source information is CSV based strings) etc.
+
+Once the data is streamlined, they were loaded to AWS Athena and Glue Jobs(python Jupyter notebooks) take over and process that to insert into right table by autoindexing through available crawlers.
+
+Once the data is processed using few custom business logic, they were loaded into another table(called refined CostOptimization).
+
+We had developed a visualization tool using React, Java and Python which fetches the data from that above refined CostOptimization Table and extrapolates using previous usage data to show Usage Trend and Predictions for the next month usage through regression.
+
+This visualization shows also using easy bar charts to compare the usage with previous months usage. The pie chart shows how much expenses were going to each of the different services.
+
+By clicking on each of the LOBs, they can drill down(by expanding view) and see which project uses how much of AWS services and also at each AWS service level.
+
+The performance was measured by how much of cost optimization opportunity for each LOB, this tool is able to identify(in millions of dollars) on monthly, quarterly, half yearly and yearly basis.
+
+Security is important for us, so all the data, processing, code required proper levels of access - authentication, authorization mechanisms.
+
+References: uCertify. (2025). Foundations of Data (Latest ed.). Southern New Hampshire University.
