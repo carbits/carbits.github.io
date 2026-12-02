@@ -1,0 +1,64 @@
+Where I currently work, performance measurement is a driving factor behind what I do on a daily basis. I am a food and beverage yield optimization analyst, and my primary goal is to improve restaurant reservation efficiency. There are many moving parts to this work, and only so much that I can control myself. I can create the most optimal seating and reservation template, but if customers arrive late, are sat late, stay longer than anticipated after their meal, or if staffing levels are not where they need to be, we can run into issues where tables are unavailable, ticket times get longer, and overall operations and guest satisfaction decline.
+
+There are several metrics that are used to evaluate restaurant performance:
+
+Utilization (the amount of booked reservations versus the total authorized reservation capacity)
+Booking Pace (how quickly reservations are booked and which dates, times, or table types fill up first)
+Same Day Cancellations
+No Show Rates
+Walk In Demand
+Timing Metrics (arrival time, wait time, turn time, bus time, and idle time)
+Guest Counts
+Check Averages
+These metrics give us a good view of how a restaurant is performing, but there are some additional metrics that could help tell a more complete story. Guest satisfaction scores, repeat visitation, and revenue per seat could provide more insight into how reservation performance impacts the overall guest experience and profitability.
+
+One of the most useful tools we use is dashboards. Dashboards provide easy access to views into a restaurant's operations. A location manager can look at a dashboard and quickly see how well the restaurant is booking over the next 60 days, what reservations look like for today, how utilization is trending, and how turn times compare to expectations. Providing this information through dashboards helps operations make decisions more quickly and saves me from having to repeatedly run the same reports and analysis.
+
+Several of the analytical models discussed in this course could also be applied to restaurant performance. Clustering can be used to group similar restaurants together based on factors such as service style, cuisine, location, or customer demographics. This can help identify trends and best practices among restaurants with similar operating characteristics.
+
+Regression analysis could be used to better understand the relationship between variables such as wait times, guest spending, utilization, and guest satisfaction. This would help identify which factors have the greatest impact on performance and where improvements would have the biggest effect.
+
+Forecasting is probably the model that is most important to my role. Historical utilization, completed reservations, walk-in demand, cancellations, and turn times can all be used to estimate future demand. When I am evaluating changes to a seating template, I regularly look at prior-year performance and recent trends to help predict how a restaurant is likely to perform in the future. Better forecasts lead to better reservation availability decisions, staffing plans, and ultimately a better guest experience.
+
+---------------
+My Response:
+Hi Glyn, nice post, sharing your highly valuable experience.
+
+Looks like you have been using most of the things that we learned in this course already. 
+Was curious if the customer inflow trend is almost following the same patterns in terms of seasonal/festival occasions. Like Thanksgiving, labor day, US Holidays, Weekends, Valentines day etc.
+Also, was very much interested to know how do you/the organization handles unexpected huge volumes - I think some of the items you can procure on need basis, however what happens to the number of space/seats available which cannot be immediately increased or adjusted.? For some reason or other how do you manage large volume of ordered items, but order was changed/cancelled?
+
+Unexpected volume adjustments were the biggest challenges in these type of businesses, I think.
+
+===============================================
+Post by Randie:
+Hello! In my current role in the auto finance industry, performance is measured in several ways, but I have learned that meeting a performance goal does not always mean the work is being done effectively. I handle account concerns that sometimes require extensive research, communication with other departments, and making sure the resolution follows company policies and regulatory requirements. Of course, the organization wants employees to be productive and resolve concerns in a timely manner. However, I think the bigger goal should be making sure those concerns are resolved accurately so customers do not have to reach out repeatedly about the same issue.
+
+Some of the metrics used to measure performance include productivity, quality assurance scores, and efficiency. While I understand why these measurements are necessary, I also think they can create an incomplete picture of an employee's performance. For example, one advocate might resolve ten straightforward concerns while another resolves five that require extensive research. Looking strictly at productivity, the first advocate appears to be performing better, even though the second may have handled more difficult situations. I think measuring repeat contacts, case complexity, and whether an issue was resolved correctly the first time would provide a better understanding of performance. It would also help management determine whether current expectations are realistic or if certain processes are creating unnecessary delays.
+
+If I were applying what I learned in this course, I would start with clustering to see whether certain types of customer concerns naturally fall into different categories based on complexity, resolution time, and the amount of research required. I would also consider regression analysis to determine whether workload and case complexity have a meaningful relationship with quality assurance scores. A dashboard could then bring everything together so management could compare productivity with resolution accuracy instead of viewing each metric separately. One thing this course has made me think about differently is how easily numbers can influence decisions without telling the entire story. An employee can meet every productivity expectation and still have unresolved issues that create additional work later. To me, the value of analytics is being able to recognize those gaps and use the information to improve both employee performance and the overall customer experience.
+
+
+
+My response:
+Hi Randie, thanks for your post regarding the auto Finance industry and your experience.
+
+I agree with your 100%. Wherever humans, emotions, psychology is involved, it is difficult to measure. Very similar they say in CyberSecurity - the weakest link is the Human.
+
+The effectiveness of handling calls - first level, second level, third level etc., does not necessarily involve same level of difficulty, experience, expertise etc.
+
+The first level associate handling a call is meeting the customer first time, not having much background or information. After he collects the information and eventually not able to handle himself, when second level person gets involved the challenges may be harder, but priori information collection(kind of Bayes Theorem) is available at disposal. The same sequence goes to the next levels.
+
+Also, handling the customer in one segment of auto - for example Low/Mid range Sedans are different all the way in another segment(Say Luxury cars). The Luxury segment does not worry too much about few thousand dollars if it can fetch them more luxury/branding or ego boost.
+
+Another factor I consider is seasonal promotions and discount especially at the end of year/festival seasons is much easier to handle customers as they want to make use of the discounts available now. No wonder why sales are high during festival seasons.
+
+Having said all that, I still feel, it is difficult to measure performance accurately by attributing to only few visible attributes.
+
+I know there are models, but none of them predict/calculate accurately is my humble thoughts.
+
+References:
+
+https://www.coxautoinc.com/insights/2019-car-buyer-journey-luxury/    
+
+https://cars.usnews.com/cars-trucks/advice/best-times-to-buy-a-car
